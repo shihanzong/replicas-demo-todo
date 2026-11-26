@@ -1,0 +1,1 @@
+{"description":"极简待办清单，用于验证 Replicas 工作区预览（3001 端口）","engines":{"node":">=18"},"main":"app.js","name":"replicas-demo-todo","scripts":{"start":"node app.js"},"version":"1.0.0"}
